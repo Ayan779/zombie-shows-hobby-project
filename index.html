@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zombie Shows</title>
+
+    <style>
+      body {
+        background: darkolivegreen;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      img {
+        max-width: 80%;
+        display: block;
+        margin: 10px auto;
+        border-radius: 10px;
+      }
+
+      p {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 18px;
+        line-height: 1.5;
+      }
+
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid rgb(16, 2, 2);
+        background: white;
+        font-size: 20px;
+        border-radius: 6px;
+        padding: 10px 15px;
+        transition: all 150ms ease-in-out;
+      }
+
+      button:hover {
+        background: rgb(13, 1, 1);
+        color: white;
+        cursor: pointer;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 20px auto;
+        background: white;
+        padding: 10px;
+        border-radius: 10px;
+      }
+
+      footer {
+        text-align: center;
+        margin: 10px 0;
+        color: white;
+        font-size: 18px;
+      }
+
+      .theme-button {
+        font-size: 12px;
+        background: black;
+        color: white;
+        padding: 5px 8px;
+      }
+
+      .theme-button:hover {
+        color: black;
+        background: white;
+      }
+
+      .zombie-intro-image {
+        border-radius: 10px;
+        transition: all 150ms ease-in-out;
+        object-fit: cover;
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+      }
+
+      .zombie-intro-image:hover {
+        filter: contrast(80%);
+        transform: scale(1.1);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-gap: 15px;
+        margin: 15px 0;
+      }
+
+      .grid img {
+        width: 100%;
+        max-width: 100%;
+        height: 100px;
+        object-fit: cover;
+        margin: 0;
+        border-radius: 8px;
+        transition: all 150ms ease-in-out;
+      }
+      .grid img:hover {
+        transform: scale(1.1);
+      }
+
+      .change {
+        background: rgb(39, 21, 14);
+        color: white;
+    
+      }
+      .change  .container {
+        background: rgba(8, 158, 8, 0.1);
+       
+      }
+      .change  a {
+        color: rgb(16, 142, 184);
+      }
+      .change  button {
+        background: rgb(96, 8, 8);
+        color: black;
+      }
+      
+      
+      
+    </style>
+  </head>
+
+  <body>
+    <button class="theme-button">Change theme</button>
+
+    <div class="container">
+      <h1>Zombie Shows</h1>
+      <h2>My favorite type of entertainment</h2>
+
+      <a
+        href="https://en.wikipedia.org/wiki/Zombie_apocalypse"
+        target="_blank"
+      >
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/088/original/max-ovcharenko-oC-eaWaqSOo-unsplash.jpg?1785730936"
+          alt="A dark post-apocalyptic scene"
+          class="zombie-intro-image"
+        />
+      </a>
+      <div class="grid">
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/087/original/juan-giraudo-FVjF10i1NVs-unsplash.jpg?1785730926"
+        alt="Post-apocalyptic survival scene"
+      />
+
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/086/original/daniel-lincoln-Mn3lkbSQRLY-unsplash.jpg?1785730914"
+        alt="Dark and suspenseful scene"
+      />
+
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/085/original/alice-alinari-1jY-zYXGT6E-unsplash.jpg?1785730901"
+        alt="Zombie-themed scene"
+      />
+
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/084/original/alexandre-lallemand-_tiDSbSONkU-unsplash.jpg?1785730839"
+        alt="Abandoned post-apocalyptic location"
+      />
+    </div>
+      <p>
+        I enjoy watching zombie shows because they combine survival, action, and
+        suspense. My favorite zombie series is The Walking Dead because it shows
+        how people work together and survive in a dangerous world. I find the
+        characters, difficult choices, and unexpected events exciting. Zombie
+        shows are not only about monsters—they also explore courage, friendship,
+        leadership, and what people are willing to do to protect those they
+        love.
+
+        <br /><br />
+        <a
+          href="https://en.wikipedia.org/wiki/Zombie_apocalypse"
+          target="_blank"
+        >
+          <strong>Read on Wikipedia</strong>
+        </a>
+      </p>
+
+    </div>
+
+    <footer>
+      Coded by
+      <a href="https://www.shecodes.io/graduates/12221-ayan-ibrahim" target="_blank">
+        Ayan Ibrahim
+      </a>
+    </footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+
+        if (body.classList.contains("change")) {
+          body.classList.remove("change");
+        } else {
+          body.classList.add("change");
+        }
+      }
+
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
